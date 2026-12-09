@@ -3,7 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Portal | Miffle Studios</title>
+    <title>Get a Quote | Miffle Studios — Santa Clara Web &amp; IT Studio</title>
+    <meta name="description" content="Request a flat-rate $450 website redesign, $650 complete web and Google Workspace setup, custom graphic design, or device repair quote from Miffle Studios in Santa Clara, CA.">
+    <link rel="canonical" href="https://mifflestudios.com/contact">
+    <meta property="og:title" content="Get a Quote | Miffle Studios">
+    <meta property="og:description" content="Contact Danny Santos at Miffle Studios in Santa Clara, CA for web design, Google Workspace IT setup, graphic design, or game collaboration.">
+    <meta property="og:url" content="https://mifflestudios.com/contact">
+    <meta property="og:type" content="website">
     <link rel="icon" type="image/png" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/svgs/solid/envelope.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,90 +24,107 @@
         <div class="decor-bar-purple"></div>
     </div>
 
-    <nav>
+    <nav aria-label="Primary navigation">
         <a href="." class="logo-container">
             <div class="logo-icon">MS</div>
             <div class="logo-text">Miffle<br>Studios</div>
         </a>
-        <ul class="nav-links">
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+            <span class="nav-toggle-bars" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </span>
+        </button>
+        <ul id="primary-navigation" class="nav-links">
             <li><a href=".">Home</a></li>
-            <li><a href="about">Games</a></li>
-            <li><a href="structure">Studio Structure</a></li>
-            <li><a href="services">Our Other Services / Businesses</a></li>
-            <li><a href="contact" class="active">Contact Portal</a></li>
+            <li><a href="services">Web &amp; IT Services</a></li>
+            <li><a href="about">About &amp; Portfolio</a></li>
+            <li><a href="contact" class="btn cta-nav active">Get a Quote</a></li>
         </ul>
     </nav>
+    <div class="nav-backdrop" aria-hidden="true"></div>
 
     <header class="page-header">
-        <div class="tag-badge">Central Communications</div>
-        <h1>Enterprise Gateway</h1>
-        <p>Submit inquiries to our respective business sectors. The Office of Operations routes all requests directly to the appropriate operational branch.</p>
+        <div class="tag-badge">Quote &amp; Project Inquiry</div>
+        <h1>Start Your Project</h1>
+        <p>Tell us about your website, Google Workspace setup, graphic design, or repair needs. You will hear back directly from Danny Santos within 24 hours.</p>
     </header>
 
     <section class="section-container">
         <div class="contact-wrapper">
-            
+
             <div class="contact-info">
                 <div class="info-header">
-                    <h2>Connect with us</h2>
-                    <p>File proposal parameters, project feedback lines, or technical device assistance requests through our unified form routing layer.</p>
+                    <h2>Direct Contact</h2>
+                    <p>Serving small businesses, community organizations, and creators across Santa Clara and Silicon Valley.</p>
                 </div>
 
                 <div class="contact-method-row">
                     <div class="method-icon-box"><i class="fa-solid fa-envelope"></i></div>
                     <div class="method-text">
-                        <h4>Direct Electronic Mail</h4>
-                        <a href="mailto:mfsown.Danny@post.com">mfsown.Danny@post.com</a>
+                        <h4>Email</h4>
+                        <a href="mailto:dannymstc@gmail.com">dannymstc@gmail.com</a>
                     </div>
                 </div>
 
                 <div class="contact-method-row">
-                    <div class="method-icon-box"><i class="fa-solid fa-bullhorn"></i></div>
+                    <div class="method-icon-box"><i class="fa-solid fa-phone"></i></div>
                     <div class="method-text">
-                        <h4>Corporate Response Cycles</h4>
-                        <p>Standard pipeline reviews route submissions within a 24–48 tracking loop.</p>
+                        <h4>Phone / Text</h4>
+                        <a href="tel:+16692780180">(669) 278-0180</a>
+                    </div>
+                </div>
+
+                <div class="contact-method-row">
+                    <div class="method-icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="method-text">
+                        <h4>Service Area</h4>
+                        <p>Santa Clara, CA &amp; Silicon Valley</p>
                     </div>
                 </div>
             </div>
 
             <form id="studioForm" class="form-box" action="https://api.web3forms.com/submit" method="POST">
-                
+
                 <input type="hidden" name="access_key" value="92f7ea39-3568-4700-be31-6650dc2c8dda">
-                <input type="hidden" name="from_name" value="Miffle Studios Corporate Portal">
-                <input type="hidden" name="subject" value="New Inquiry Logged via Enterprise Gateway">
-                
+                <input type="hidden" name="from_name" value="Miffle Studios Quote Portal">
+                <input type="hidden" name="subject" value="New Project Inquiry — Miffle Studios">
+
                 <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
 
                 <div class="form-group">
-                    <label for="name">Inquirer Name / Organization</label>
-                    <input type="text" id="name" name="name" class="form-control" placeholder="Jane Doe" required>
+                    <label for="name">Your Name / Business or Organization</label>
+                    <input type="text" id="name" name="name" class="form-control" placeholder="Jane Doe — Local Business" required>
                 </div>
-                
+
                 <div class="form-group">
                     <label id="emailLabel" for="email">Email Address <span style="font-weight: 400; color: var(--text-muted); font-size: 0.8rem;">(Required if no phone)</span></label>
-                    <input type="email" id="email" name="email" class="form-control" placeholder="jane@example.com">
+                    <input type="email" id="email" name="email" class="form-control" placeholder="you@example.com">
                 </div>
 
                 <div class="form-group">
                     <label id="phoneLabel" for="phone">Phone Number <span style="font-weight: 400; color: var(--text-muted); font-size: 0.8rem;">(Required if no email)</span></label>
-                    <input type="tel" id="phone" name="phone" class="form-control" placeholder="(555) 555-5555">
+                    <input type="tel" id="phone" name="phone" class="form-control" placeholder="(669) 555-0199">
                 </div>
-                
+
                 <div class="form-group">
-                    <label for="division_select">Target Business Division</label>
+                    <label for="division_select">Service / Package Needed</label>
                     <select id="division_select" name="targeted_division" class="form-control">
-                        <option value="Sector Beta - Tech Support & Troubleshooting">Sector Beta — Interactive Technology Services (Troubleshooting &amp; Repairs)</option>
-                        <option value="Sector Alpha - Entertainment & Game Design">Sector Alpha — Interactive Entertainment (Game Design &amp; Production)</option>
-                        <option value="Corporate - Administration & HR">General Corporate Administration / Public Relations</option>
+                        <option value="Local Website Redesign Package ($450 Flat)">Local Website Redesign Package ($450 Flat)</option>
+                        <option value="Complete Web + Tech System Setup ($650 Flat)">Complete Web + Tech System Setup ($650 Flat)</option>
+                        <option value="Custom Quote / Graphic Design / Monthly Care">Custom Quote / Graphic Design / Monthly Care</option>
+                        <option value="Device Repair & Troubleshooting (Tech Troubleshoots)">Device Repair &amp; Troubleshooting (Tech Troubleshoots)</option>
+                        <option value="Game Development & Creative Collaboration">Game Development &amp; Creative Collaboration</option>
                     </select>
                 </div>
-                
+
                 <div class="form-group">
-                    <label for="message">Inquiry parameters / Details</label>
-                    <textarea id="message" name="message" class="form-control" placeholder="Describe the specifics of your request line, equipment configurations, or project concepts..." required></textarea>
+                    <label for="message">Project Details</label>
+                    <textarea id="message" name="message" class="form-control" placeholder="Share your current website link (if any), timeline, or the tech/design help you are looking for..." required></textarea>
                 </div>
-                
-                <button type="submit" class="btn btn-primary" style="width: 100%; border: none;">Transmit Submission</button>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; border: none;">Send Inquiry</button>
             </form>
 
         </div>
@@ -110,46 +133,43 @@
     <footer>
         <div class="footer-grid">
             <div class="footer-brand">
-                <a href="." class="logo-container" style="margin-bottom: 0.5rem;">
+                <a href="." class="logo-container" style="margin-bottom: 0.25rem;">
                     <div class="logo-icon" style="font-size: 1.8rem;">MS</div>
                     <div class="logo-text" style="font-size: 0.65rem;">Miffle<br>Studios</div>
                 </a>
-                <p>Architecting multi-business excellence across interactive entertainment and hardware-software optimization pipelines.</p>
-                <div class="footer-socials">
-                    <a href="#" class="social-circle"><i class="fa-brands fa-discord"></i></a>
-                    <a href="#" class="social-circle"><i class="fa-brands fa-github"></i></a>
-                    <a href="#" class="social-circle"><i class="fa-brands fa-x-twitter"></i></a>
-                </div>
+                <p>Custom web design, graphic design, and practical IT system setup for Santa Clara &amp; Silicon Valley businesses.</p>
+                <span class="footer-location"><i class="fa-solid fa-location-dot"></i> Santa Clara, CA</span>
             </div>
+
             <div class="footer-col">
-                <h4>Sectors Matrix</h4>
+                <h4>Navigation</h4>
                 <ul class="footer-links">
-                    <li><a href=".">Home Overview</a></li>
-                    <li><a href="about">Games Sector (Alpha)</a></li>
-                    <li><a href="services">Other Services (Beta)</a></li>
+                    <li><a href=".">Home</a></li>
+                    <li><a href="services">Web &amp; IT Services</a></li>
+                    <li><a href="about">About &amp; Portfolio</a></li>
+                    <li><a href="contact">Get a Quote</a></li>
                 </ul>
             </div>
+
             <div class="footer-col">
-                <h4>Framework</h4>
+                <h4>Contact &amp; Archive</h4>
                 <ul class="footer-links">
-                    <li><a href="structure">9 Finalized Offices</a></li>
-                    <li><a href="about">Production Workflows</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Operations</h4>
-                <ul class="footer-links">
-                    <li><a href="contact">Contact Portal</a></li>
-                    <li><a href="mailto:mfsown.Danny@post.com">Administration Email</a></li>
+                    <li><a href="mailto:dannymstc@gmail.com">dannymstc@gmail.com</a></li>
+                    <li><a href="tel:+16692780180">(669) 278-0180</a></li>
+                    <li><a href="https://techtbs.mifflestudios.com" target="_blank" rel="noopener noreferrer">Tech Troubleshoots Portal</a></li>
+                    <li><a href="https://games.mifflestudios.com" target="_blank" rel="noopener noreferrer">Interactive Games Studio</a></li>
+                    <li><a href="structure" class="footer-archive-link">Legacy Archive (Studio Structure)</a></li>
+                    <li><a href="https://archive.mifflestudios.com" target="_blank" rel="noopener noreferrer" class="footer-archive-link">v1 Corporate Archive</a></li>
                 </ul>
             </div>
         </div>
         <div class="footer-bottom">
             <p>&copy; 2026 Miffle Studios. All rights reserved.</p>
-            <p>Authorized Multi-Business Corporate Hub.</p>
+            <p>Santa Clara, California &bull; Web, Graphics &amp; IT Systems</p>
         </div>
     </footer>
 
+    <script src="nav.js" defer></script>
     <script>
         const form = document.getElementById('studioForm');
         const emailInput = document.getElementById('email');
@@ -158,7 +178,7 @@
         form.addEventListener('submit', function(event) {
             if (!emailInput.value.trim() && !phoneInput.value.trim()) {
                 event.preventDefault();
-                alert('Please provide either an Email Address or a Phone Number so the Office of Operations can route your reply!');
+                alert('Please provide either an Email Address or a Phone Number so we can reply to your inquiry!');
                 emailInput.style.borderColor = '#9d00ff';
                 phoneInput.style.borderColor = '#9d00ff';
             }
