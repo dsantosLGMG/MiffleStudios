@@ -3,13 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Miffle Studios | Diversified Creative &amp; Technical Enterprise</title>
+    <title>Miffle Studios | Santa Clara Web Design, Graphic Design &amp; IT Systems</title>
+    <meta name="description" content="Miffle Studios is a Santa Clara, CA web design, graphic design, and IT setup studio led by Danny Santos—building fast mobile-first websites, brand graphics, and Google Workspace systems for Silicon Valley businesses.">
+    <link rel="canonical" href="https://mifflestudios.com/">
+    <meta property="og:title" content="Miffle Studios | Santa Clara Web Design &amp; IT Systems">
+    <meta property="og:description" content="Custom mobile-first websites, brand graphics, and Google Workspace/IT system setup for local businesses and organizations in Santa Clara &amp; Silicon Valley.">
+    <meta property="og:url" content="https://mifflestudios.com/">
+    <meta property="og:type" content="website">
     <link rel="icon" type="image/png" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/svgs/solid/layer-group.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Playfair+Display:wght@900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Miffle Studios",
+      "url": "https://mifflestudios.com",
+      "description": "Local creative web design, graphic design, and IT system setup studio in Santa Clara, CA, also offering interactive game development.",
+      "founder": {
+        "@type": "Person",
+        "name": "Danny Santos Cortes"
+      },
+      "email": "dannymstc@gmail.com",
+      "telephone": "+1-669-278-0180",
+      "priceRange": "$450 - $650",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Santa Clara",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        "Santa Clara, CA",
+        "Silicon Valley"
+      ],
+      "sameAs": [
+        "https://techtbs.mifflestudios.com",
+        "https://games.mifflestudios.com",
+        "https://archive.mifflestudios.com"
+      ]
+    }
+    </script>
 </head>
 <body>
 
@@ -18,30 +55,37 @@
         <div class="decor-bar-purple"></div>
     </div>
 
-    <nav>
+    <nav aria-label="Primary navigation">
         <a href="." class="logo-container">
             <div class="logo-icon">MS</div>
             <div class="logo-text">Miffle<br>Studios</div>
         </a>
-        <ul class="nav-links">
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+            <span class="nav-toggle-bars" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </span>
+        </button>
+        <ul id="primary-navigation" class="nav-links">
             <li><a href="." class="active">Home</a></li>
-            <li><a href="about">Games</a></li>
-            <li><a href="structure">Studio Structure</a></li>
-            <li><a href="services">Our Other Services / Businesses</a></li>
-            <li><a href="contact" class="btn cta-nav">Connect</a></li>
+            <li><a href="services">Web &amp; IT Services</a></li>
+            <li><a href="about">About &amp; Portfolio</a></li>
+            <li><a href="contact" class="btn cta-nav">Get a Quote</a></li>
         </ul>
     </nav>
+    <div class="nav-backdrop" aria-hidden="true"></div>
 
     <section class="hero">
         <div class="hero-wrapper">
             <div class="hero-content">
-                <div class="tag-badge">Multi-Business Enterprise</div>
-                <h1>Creative Innovation.<br><span>Technical Precision.</span></h1>
-                <p>Miffle Studios is a diversified multi-business corporation managing high-level pipelines across both creative entertainment sectors and advanced technology deployment services.</p>
-                
+                <div class="tag-badge">Santa Clara Web &amp; IT Studio</div>
+                <h1>Modern Websites.<br><span>Reliable Tech Systems.</span></h1>
+                <p>Led by Danny Santos in Santa Clara, Miffle Studios builds custom mobile-first websites, cohesive brand graphics, and dependable Google Workspace &amp; IT setups for local businesses and organizations across Silicon Valley.</p>
+
                 <div class="action-group">
-                    <a href="about" class="btn btn-primary">Our Entertainment Sector</a>
-                    <a href="services" class="btn btn-secondary">Our Technical Services</a>
+                    <a href="services#packages" class="btn btn-primary">View Packages</a>
+                    <a href="#work" class="btn btn-secondary">See Live Work</a>
                 </div>
             </div>
 
@@ -49,57 +93,159 @@
                 <div class="floating-circle"></div>
                 <div class="card-mockup">
                     <div class="studio-accent-badge">
-                        <i class="fa-solid fa-layer-group"></i>
+                        <i class="fa-solid fa-laptop-code"></i>
                     </div>
-                    <h3>Two Sectors.<br>One Premium Standard.</h3>
-                    <p>Fusing complex narrative worlds with deep software diagnostics, solid-state system repairs, and structural tech assistance pipelines to seamlessly map answers onto any corporate or entertainment challenge.</p>
+                    <h3>Built for Local Growth.<br>Backed by Real IT.</h3>
+                    <p>No bloated agency retainers or broken templates. Get a fast, search-ready site paired with custom domain email, DNS security, and hands-on local support.</p>
+                    <div class="mockup-pills">
+                        <span class="mockup-pill">Mobile-First Web</span>
+                        <span class="mockup-pill">Google Workspace</span>
+                        <span class="mockup-pill">Brand Graphics</span>
+                    </div>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <section id="work" class="section-container">
+        <div class="section-header">
+            <div class="tag-badge">Featured Live Work</div>
+            <h2>Recent Projects &amp; Interactive Builds</h2>
+            <p>From local service portals and community organizations to original creative software, explore what Miffle Studios builds.</p>
+        </div>
+
+        <div class="work-grid">
+            <article class="work-card">
+                <div class="work-meta">
+                    <div class="work-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <span class="work-tag">Live Service Portal</span>
+                </div>
+                <h3>Technology Troubleshoots</h3>
+                <p>Dark-mode hardware diagnostics, OS restoration, and instant-quote service portal engineered for fast repair intake and transparent device pricing.</p>
+                <a href="https://techtbs.mifflestudios.com" target="_blank" rel="noopener noreferrer" class="work-link">
+                    Visit techtbs.mifflestudios.com <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+            </article>
+
+            <article class="work-card">
+                <div class="work-meta">
+                    <div class="work-icon"><i class="fa-solid fa-globe"></i></div>
+                    <span class="work-tag">Community &amp; Branding</span>
+                </div>
+                <h3>IBC Silicon Valley</h3>
+                <p>Bilingual community church website, event schedules, and visual branding—structured so visitors on phones or desktops can find service times and updates effortlessly.</p>
+                <a href="contact" class="work-link">
+                    Request a Similar Build <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </article>
+
+            <article class="work-card">
+                <div class="work-meta">
+                    <div class="work-icon"><i class="fa-solid fa-palette"></i></div>
+                    <span class="work-tag">WEB &amp; BRAND DESIGN</span>
+                </div>
+                <h3>Custom Local Business Sites</h3>
+                <p>Mobile-first websites, local SEO setup, and custom promo graphics built for Santa Clara shops, studios, and community organizations.</p>
+                <a href="services" class="work-link">
+                    View Packages &amp; Details <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </article>
+        </div>
+    </section>
+
+    <section id="packages" class="section-container">
+        <div class="section-header">
+            <div class="tag-badge">Transparent Flat Pricing</div>
+            <h2>Core Local Business Packages</h2>
+            <p>Straightforward one-time build rates for Santa Clara and Silicon Valley teams, with a 2-month free care trial included.</p>
+        </div>
+
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <span class="pricing-badge">Web Foundation</span>
+                <h3>Local Website Redesign</h3>
+                <div class="pricing-amount">
+                    <span class="pricing-price">$450</span>
+                    <span class="pricing-term">flat one-time</span>
+                </div>
+                <p class="pricing-summary">Ideal for established local shops, churches, and solo providers ready to modernize an outdated site.</p>
+                <ul class="pricing-features">
+                    <li><i class="fa-solid fa-check"></i> 4–5 custom mobile-first pages tailored to your services</li>
+                    <li><i class="fa-solid fa-check"></i> Custom domain connection &amp; free SSL certificate setup</li>
+                    <li><i class="fa-solid fa-check"></i> Local SEO foundation &amp; Google Business Profile link</li>
+                    <li><i class="fa-solid fa-check"></i> 2-month free care trial (includes up to 10 promo graphics)</li>
+                </ul>
+                <div class="pricing-care-note">
+                    <strong>Optional Ongoing Care:</strong> $35/mo after your 2-month free trial for updates, backups, and graphic tweaks.
+                </div>
+                <a href="contact" class="btn btn-secondary">Request Website Redesign</a>
+            </div>
+
+            <div class="pricing-card featured">
+                <span class="pricing-badge">Most Complete</span>
+                <h3>Complete Web + Tech Setup</h3>
+                <div class="pricing-amount">
+                    <span class="pricing-price">$650</span>
+                    <span class="pricing-term">flat one-time</span>
+                </div>
+                <p class="pricing-summary">Everything you need to look sharp online and run smooth email, cloud storage, and scheduling behind the scenes.</p>
+                <ul class="pricing-features">
+                    <li><i class="fa-solid fa-check"></i> Everything included in the Local Website Redesign</li>
+                    <li><i class="fa-solid fa-check"></i> Google Workspace custom email (<code>you@business.com</code>)</li>
+                    <li><i class="fa-solid fa-check"></i> Full SPF, DKIM &amp; DMARC DNS email security records</li>
+                    <li><i class="fa-solid fa-check"></i> Shared Google Drive structure &amp; booking/POS onboarding</li>
+                </ul>
+                <div class="pricing-care-note">
+                    <strong>Optional Ongoing Care:</strong> $50/mo after your 2-month free trial covering web updates &amp; Workspace admin support.
+                </div>
+                <a href="contact" class="btn btn-primary">Book Complete Setup</a>
+            </div>
+        </div>
+
+        <div class="section-footer-cta">
+            <a href="services" class="btn btn-secondary">Compare All Services &amp; Features <i class="fa-solid fa-arrow-right"></i></a>
         </div>
     </section>
 
     <footer>
         <div class="footer-grid">
             <div class="footer-brand">
-                <a href="." class="logo-container" style="margin-bottom: 0.5rem;">
+                <a href="." class="logo-container" style="margin-bottom: 0.25rem;">
                     <div class="logo-icon" style="font-size: 1.8rem;">MS</div>
                     <div class="logo-text" style="font-size: 0.65rem;">Miffle<br>Studios</div>
                 </a>
-                <p>Architecting multi-business excellence across interactive entertainment and hardware-software optimization pipelines.</p>
-                <div class="footer-socials">
-                    <a href="#" class="social-circle"><i class="fa-brands fa-discord"></i></a>
-                    <a href="#" class="social-circle"><i class="fa-brands fa-github"></i></a>
-                    <a href="#" class="social-circle"><i class="fa-brands fa-x-twitter"></i></a>
-                </div>
+                <p>Custom web design, graphic design, and practical IT system setup for Santa Clara &amp; Silicon Valley businesses.</p>
+                <span class="footer-location"><i class="fa-solid fa-location-dot"></i> Santa Clara, CA</span>
             </div>
+
             <div class="footer-col">
-                <h4>Sectors Matrix</h4>
+                <h4>Navigation</h4>
                 <ul class="footer-links">
-                    <li><a href=".">Home Overview</a></li>
-                    <li><a href="about">Games Sector (Alpha)</a></li>
-                    <li><a href="services">Other Services (Beta)</a></li>
+                    <li><a href=".">Home</a></li>
+                    <li><a href="services">Web &amp; IT Services</a></li>
+                    <li><a href="about">About &amp; Portfolio</a></li>
+                    <li><a href="contact">Get a Quote</a></li>
                 </ul>
             </div>
+
             <div class="footer-col">
-                <h4>Framework</h4>
+                <h4>Contact &amp; Archive</h4>
                 <ul class="footer-links">
-                    <li><a href="structure">9 Finalized Offices</a></li>
-                    <li><a href="about">Production Workflows</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Operations</h4>
-                <ul class="footer-links">
-                    <li><a href="contact">Contact Portal</a></li>
-                    <li><a href="mailto:mfsown.Danny@post.com">Administration Email</a></li>
+                    <li><a href="mailto:dannymstc@gmail.com">dannymstc@gmail.com</a></li>
+                    <li><a href="tel:+16692780180">(669) 278-0180</a></li>
+                    <li><a href="https://techtbs.mifflestudios.com" target="_blank" rel="noopener noreferrer">Tech Troubleshoots Portal</a></li>
+                    <li><a href="https://games.mifflestudios.com" target="_blank" rel="noopener noreferrer">Interactive Games Studio</a></li>
+                    <li><a href="structure" class="footer-archive-link">Legacy Archive (Studio Structure)</a></li>
+                    <li><a href="https://archive.mifflestudios.com" target="_blank" rel="noopener noreferrer" class="footer-archive-link">v1 Corporate Archive</a></li>
                 </ul>
             </div>
         </div>
         <div class="footer-bottom">
             <p>&copy; 2026 Miffle Studios. All rights reserved.</p>
-            <p>Authorized Multi-Business Corporate Hub.</p>
+            <p>Santa Clara, California &bull; Web, Graphics &amp; IT Systems</p>
         </div>
     </footer>
 
+    <script src="nav.js" defer></script>
 </body>
 </html>
