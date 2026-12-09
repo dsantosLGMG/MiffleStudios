@@ -3,7 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Other Services | Miffle Studios</title>
+    <title>Web, Design &amp; IT Services | Miffle Studios — Santa Clara, CA</title>
+    <meta name="description" content="Explore custom mobile-responsive web design, local SEO, graphic design, Google Workspace setup, and flat-rate $450 and $650 packages in Santa Clara &amp; Silicon Valley.">
+    <link rel="canonical" href="https://mifflestudios.com/services">
+    <meta property="og:title" content="Web, Design &amp; IT Services | Miffle Studios">
+    <meta property="og:description" content="Custom websites, local SEO, graphic design, Google Workspace setup, and device diagnostics for Santa Clara &amp; Silicon Valley businesses.">
+    <meta property="og:url" content="https://mifflestudios.com/services">
+    <meta property="og:type" content="website">
     <link rel="icon" type="image/png" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/svgs/solid/screwdriver-wrench.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,91 +24,208 @@
         <div class="decor-bar-purple"></div>
     </div>
 
-    <nav>
+    <nav aria-label="Primary navigation">
         <a href="." class="logo-container">
             <div class="logo-icon">MS</div>
             <div class="logo-text">Miffle<br>Studios</div>
         </a>
-        <ul class="nav-links">
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+            <span class="nav-toggle-bars" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </span>
+        </button>
+        <ul id="primary-navigation" class="nav-links">
             <li><a href=".">Home</a></li>
-            <li><a href="about">Games</a></li>
-            <li><a href="structure">Studio Structure</a></li>
-            <li><a href="services" class="active">Our Other Services / Businesses</a></li>
-            <li><a href="contact" class="btn cta-nav">Connect</a></li>
+            <li><a href="services" class="active">Web &amp; IT Services</a></li>
+            <li><a href="about">About &amp; Portfolio</a></li>
+            <li><a href="contact" class="btn cta-nav">Get a Quote</a></li>
         </ul>
     </nav>
+    <div class="nav-backdrop" aria-hidden="true"></div>
 
     <header class="page-header">
-        <div class="tag-badge">Interactive Technology</div>
-        <h1>Welcome to Sector Beta - Technical Services</h1>
-        <p>Our operational services division provides fast, reliable, and expert troubleshooting infrastructure to keep your hardware systems running perfectly.</p>
+        <div class="tag-badge">Web, Design &amp; IT Services</div>
+        <h1>Practical Digital &amp; Tech Solutions</h1>
+        <p>Everything local Santa Clara businesses and community organizations need to look credible online, stay discoverable in search, and run reliable day-to-day tech systems.</p>
     </header>
 
     <section class="section-container">
-        <div class="split-layout">
-            <div class="split-text">
-                <h2>Brief Sector Overview</h2>
-                <p>We provide structural technical support configurations designed to solve optimization bottlenecks, OS failures, and hardware constraints with professional precision.</p>
-                <p>From clean drive installations to physical system repairs, our services ensure seamless daily digital workflows.</p>
-            </div>
-            <div>
-                <ul class="bullets-list">
-                    <li><i class="fa-solid fa-laptop-medical"></i> <strong>OS &amp; Software Support:</strong> Safe Windows configuration, file restoration, and driver tuning.</li>
-                    <li><i class="fa-solid fa-screwdriver-wrench"></i> <strong>Hardware Infrastructure:</strong> Storage updates, solid-state drive installation, and physical device cleaning.</li>
-                    <li><i class="fa-solid fa-sliders"></i> <strong>App Optimization:</strong> Cleaning persistent application configurations and runtime lag factors.</li>
+        <div class="matrix-grid">
+            <article class="matrix-card">
+                <div class="matrix-tag">01 &bull; Web &amp; Visuals</div>
+                <h3>Custom Web &amp; Graphic Design</h3>
+                <p>Mobile-responsive websites built cleanly for phones, tablets, and desktops—paired with local SEO foundations (<code>sitemap.xml</code>, <code>robots.txt</code>, and <code>LocalBusiness</code> schema) plus custom flyers and social graphics that match your brand.</p>
+            </article>
+
+            <article class="matrix-card">
+                <div class="matrix-tag">02 &bull; Cloud &amp; Email IT</div>
+                <h3>Business Tech System Setup</h3>
+                <p>Google Workspace administration, custom domain email authentication (SPF, DKIM, and DMARC), organized shared Google Drives, and clean onboarding for appointment booking or POS tools.</p>
+            </article>
+
+            <article class="matrix-card">
+                <div class="matrix-tag">03 &bull; Hardware &amp; OS</div>
+                <h3>Device Diagnostics &amp; Repairs</h3>
+                <p>Hardware troubleshooting, SSD upgrades, clean OS restoration, and performance tuning handled directly through our dedicated Technology Troubleshoots service portal.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="packages" class="section-container">
+        <div class="section-header">
+            <div class="tag-badge">Flat-Rate Packages</div>
+            <h2>Choose Your Setup Tier</h2>
+            <p>Both packages include a 2-month free care trial (with up to 10 promo graphics), transparent one-time pricing, and optional monthly care afterward.</p>
+        </div>
+
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <span class="pricing-badge">Web Foundation</span>
+                <h3>Website Redesign</h3>
+                <div class="pricing-amount">
+                    <span class="pricing-price">$450</span>
+                    <span class="pricing-term">flat one-time</span>
+                </div>
+                <p class="pricing-summary">A fast, modern refresh for local businesses, clinics, churches, and independent service providers.</p>
+                <ul class="pricing-features">
+                    <li><i class="fa-solid fa-check"></i> 4–5 custom mobile-first pages designed from scratch</li>
+                    <li><i class="fa-solid fa-check"></i> Custom domain setup &amp; free SSL security configuration</li>
+                    <li><i class="fa-solid fa-check"></i> Local SEO setup (metadata, <code>sitemap.xml</code>, <code>robots.txt</code>, schema)</li>
+                    <li><i class="fa-solid fa-check"></i> Google Business Profile linking &amp; contact form routing</li>
+                    <li><i class="fa-solid fa-check"></i> 2-month free care trial (includes up to 10 promo graphics)</li>
                 </ul>
+                <div class="pricing-care-note">
+                    <strong>After 2-month trial:</strong> Optional $35/mo ongoing care for site updates, hosting checks, and promo graphics.
+                </div>
+                <a href="contact" class="btn btn-secondary">Select Website Redesign</a>
+            </div>
+
+            <div class="pricing-card featured">
+                <span class="pricing-badge">All-In-One Setup</span>
+                <h3>Web + Tech Setup</h3>
+                <div class="pricing-amount">
+                    <span class="pricing-price">$650</span>
+                    <span class="pricing-term">flat one-time</span>
+                </div>
+                <p class="pricing-summary">Full web presence plus professional Google Workspace email, DNS deliverability security, and team workflow tools.</p>
+                <ul class="pricing-features">
+                    <li><i class="fa-solid fa-check"></i> Everything in the $450 Website Redesign package</li>
+                    <li><i class="fa-solid fa-check"></i> Google Workspace setup with custom email (<code>you@business.com</code>)</li>
+                    <li><i class="fa-solid fa-check"></i> SPF, DKIM &amp; DMARC DNS authentication to prevent spam-folder issues</li>
+                    <li><i class="fa-solid fa-check"></i> Shared Google Drive hierarchy &amp; team permission setup</li>
+                    <li><i class="fa-solid fa-check"></i> Appointment booking or POS tool integration &amp; onboarding</li>
+                </ul>
+                <div class="pricing-care-note">
+                    <strong>After 2-month trial:</strong> Optional $50/mo ongoing care for website updates, promo graphics, and Workspace IT support.
+                </div>
+                <a href="contact" class="btn btn-primary">Select Web + Tech Setup</a>
             </div>
         </div>
 
+        <div class="comparison-wrapper">
+            <table class="comparison-table" aria-label="Package comparison table">
+                <thead>
+                    <tr>
+                        <th>Feature / Deliverable</th>
+                        <th>Website Redesign ($450)</th>
+                        <th>Web + Tech Setup ($650)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>4–5 Custom Mobile-First Pages</td>
+                        <td><span class="check-yes"><i class="fa-solid fa-check"></i> Included</span></td>
+                        <td><span class="check-yes"><i class="fa-solid fa-check"></i> Included</span></td>
+                    </tr>
+                    <tr>
+                        <td>Domain Connection &amp; Free SSL</td>
+                        <td><span class="check-yes"><i class="fa-solid fa-check"></i> Included</span></td>
+                        <td><span class="check-yes"><i class="fa-solid fa-check"></i> Included</span></td>
+                    </tr>
+                    <tr>
+                        <td>Local SEO (Schema, Sitemap, Google Business Profile)</td>
+                        <td><span class="check-yes"><i class="fa-solid fa-check"></i> Included</span></td>
+                        <td><span class="check-yes"><i class="fa-solid fa-check"></i> Included</span></td>
+                    </tr>
+                    <tr>
+                        <td>2-Month Free Care Trial (Up to 10 Promo Graphics)</td>
+                        <td><span class="check-yes"><i class="fa-solid fa-check"></i> Included</span></td>
+                        <td><span class="check-yes"><i class="fa-solid fa-check"></i> Included</span></td>
+                    </tr>
+                    <tr>
+                        <td>Google Workspace Custom Email (<code>you@business.com</code>)</td>
+                        <td><span class="check-no">&mdash;</span></td>
+                        <td><span class="check-yes"><i class="fa-solid fa-check"></i> Included</span></td>
+                    </tr>
+                    <tr>
+                        <td>SPF / DKIM / DMARC DNS Email Security</td>
+                        <td><span class="check-no">&mdash;</span></td>
+                        <td><span class="check-yes"><i class="fa-solid fa-check"></i> Included</span></td>
+                    </tr>
+                    <tr>
+                        <td>Shared Drive Setup &amp; Booking/POS Onboarding</td>
+                        <td><span class="check-no">&mdash;</span></td>
+                        <td><span class="check-yes"><i class="fa-solid fa-check"></i> Included</span></td>
+                    </tr>
+                    <tr>
+                        <td>Optional Care Plan After 2-Month Free Trial</td>
+                        <td>$35/mo</td>
+                        <td>$50/mo</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
         <div class="redirect-box">
-            <h3 style="font-size: 1.6rem; font-weight: 800; margin-bottom: 1rem; color: var(--text-main);">Looking for Dedicated Troubleshooting &amp; Quotes?</h3>
-            <p style="color: var(--text-muted); margin-bottom: 2rem; font-size: 1.05rem;">Explore our specialized, full-scale technical platform for direct bookings, device pricing parameters, and immediate technical diagnostic assistance.</p>
-            <a href="https://techtbs.mifflestudios.com" target="_blank" class="btn btn-primary" style="padding: 1rem 2.5rem; border-radius: 50px;">Visit techtbs.mifflestudios.com <i class="fa-solid fa-square-arrow-up-right"></i></a>
+            <h3>Looking for Device Diagnostics &amp; Repairs?</h3>
+            <p>For laptop repairs, SSD upgrades, OS cleanups, and instant troubleshooting quotes in Santa Clara, visit our dedicated hardware &amp; software repair portal.</p>
+            <a href="https://techtbs.mifflestudios.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 1rem 2.4rem; border-radius: 50px;">
+                Visit techtbs.mifflestudios.com <i class="fa-solid fa-square-arrow-up-right"></i>
+            </a>
         </div>
     </section>
 
     <footer>
         <div class="footer-grid">
             <div class="footer-brand">
-                <a href="." class="logo-container" style="margin-bottom: 0.5rem;">
+                <a href="." class="logo-container" style="margin-bottom: 0.25rem;">
                     <div class="logo-icon" style="font-size: 1.8rem;">MS</div>
                     <div class="logo-text" style="font-size: 0.65rem;">Miffle<br>Studios</div>
                 </a>
-                <p>Architecting multi-business excellence across interactive entertainment and hardware-software optimization pipelines.</p>
-                <div class="footer-socials">
-                    <a href="#" class="social-circle"><i class="fa-brands fa-discord"></i></a>
-                    <a href="#" class="social-circle"><i class="fa-brands fa-github"></i></a>
-                    <a href="#" class="social-circle"><i class="fa-brands fa-x-twitter"></i></a>
-                </div>
+                <p>Custom web design, graphic design, and practical IT system setup for Santa Clara &amp; Silicon Valley businesses.</p>
+                <span class="footer-location"><i class="fa-solid fa-location-dot"></i> Santa Clara, CA</span>
             </div>
+
             <div class="footer-col">
-                <h4>Sectors Matrix</h4>
+                <h4>Navigation</h4>
                 <ul class="footer-links">
-                    <li><a href=".">Home Overview</a></li>
-                    <li><a href="about">Games Sector (Alpha)</a></li>
-                    <li><a href="services">Other Services (Beta)</a></li>
+                    <li><a href=".">Home</a></li>
+                    <li><a href="services">Web &amp; IT Services</a></li>
+                    <li><a href="about">About &amp; Portfolio</a></li>
+                    <li><a href="contact">Get a Quote</a></li>
                 </ul>
             </div>
+
             <div class="footer-col">
-                <h4>Framework</h4>
+                <h4>Contact &amp; Archive</h4>
                 <ul class="footer-links">
-                    <li><a href="structure">9 Finalized Offices</a></li>
-                    <li><a href="about">Production Workflows</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Operations</h4>
-                <ul class="footer-links">
-                    <li><a href="contact">Contact Portal</a></li>
-                    <li><a href="mailto:mfsown.Danny@post.com">Administration Email</a></li>
+                    <li><a href="mailto:dannymstc@gmail.com">dannymstc@gmail.com</a></li>
+                    <li><a href="tel:+16692780180">(669) 278-0180</a></li>
+                    <li><a href="https://techtbs.mifflestudios.com" target="_blank" rel="noopener noreferrer">Tech Troubleshoots Portal</a></li>
+                    <li><a href="https://games.mifflestudios.com" target="_blank" rel="noopener noreferrer">Interactive Games Studio</a></li>
+                    <li><a href="structure" class="footer-archive-link">Legacy Archive (Studio Structure)</a></li>
+                    <li><a href="https://archive.mifflestudios.com" target="_blank" rel="noopener noreferrer" class="footer-archive-link">v1 Corporate Archive</a></li>
                 </ul>
             </div>
         </div>
         <div class="footer-bottom">
             <p>&copy; 2026 Miffle Studios. All rights reserved.</p>
-            <p>Authorized Multi-Business Corporate Hub.</p>
+            <p>Santa Clara, California &bull; Web, Graphics &amp; IT Systems</p>
         </div>
     </footer>
 
+    <script src="nav.js" defer></script>
 </body>
 </html>
